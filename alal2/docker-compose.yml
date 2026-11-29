@@ -1,0 +1,22 @@
+services:
+  vm1:
+    image: ubuntu:24.04
+    container_name: virtualization-vm1
+    command: sleep infinity
+    cpus: 1.0
+    mem_limit: 512m
+    volumes:
+      - vm1-data:/data
+
+  vm2:
+    image: ubuntu:24.04
+    container_name: virtualization-vm2
+    command: sleep infinity
+    cpus: 0.5
+    mem_limit: 256m
+    volumes:
+      - vm2-data:/data
+
+volumes:
+  vm1-data:
+  vm2-data:
